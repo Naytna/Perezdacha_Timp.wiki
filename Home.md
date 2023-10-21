@@ -16,7 +16,7 @@
  
 
 # Use case
-![Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
+![Use case](https://i.ibb.co/d5cDJZw/UseCase.png)
 
 
 # Диаграмма классов
