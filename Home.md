@@ -18,6 +18,8 @@
 # Use case
 ![Use case](https://i.ibb.co/d5cDJZw/UseCase.png)
 
+# Диаграмма структуры репозитория
+![Diagramm](https://i.ibb.co/mcLkKkk/image.png)
 
 # Диаграмма классов
 ![Diagramm](https://i.ibb.co/3yprWDZ/179010781-d33ae0cc-b34e-4f7a-bd7d-e97525e44443.jpg)
